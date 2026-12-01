@@ -14,5 +14,6 @@
 13. `git pull` to make sure it is up to date
 14. `git merge --no-ff release/vX.Y.Z -m "Merging X.Y.Z to develop"`
 15. `git push`
-16. 
+16. `git checkout release/vX.Y.Z`
+17. `hub release create -t release/vX.Y.Z -m "vX.Y.Z Release" vX.Y.Z`
 
