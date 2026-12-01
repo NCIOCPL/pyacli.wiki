@@ -6,3 +6,13 @@
 5. Commit changes with message "Bump version to be X.Y.Z"
 6. Push changes to github
 7. Test
+8. `git checkout main`
+9. `git pull` to make sure it is up to date
+10. `git merge --no-ff release/vX.Y.Z -m "Merging X.Y.Z to main"`
+11. `git push`
+12. `git checkout develop`
+13. `git pull` to make sure it is up to date
+14. `git merge --no-ff release/vX.Y.Z -m "Merging X.Y.Z to develop"`
+15. `git push`
+16. 
+
